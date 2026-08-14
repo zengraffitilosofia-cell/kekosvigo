@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contacto · Kekos</title>
+<meta content="Kekos · tienda online demo con catálogo, filtros, carrito y navegación responsive." name="description"/>
+<link href="css/style.css" rel="stylesheet"/><link href="css/components.css" rel="stylesheet"/><link href="css/responsive.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Kekos, inicio" class="brand" href="index.html">
+<img alt="Kekos - Página de inicio" src="images/logo/kekos-logo.jpg"/>
+</a>
+<nav aria-label="Navegación principal" class="desktop-nav" id="primary-navigation">
+<a href="index.html">Inicio</a>
+<a href="productos.html">Colección</a>
+<span data-category-links="" style="display:contents"></span>
+<a href="contacto.html">Contacto</a>
+</nav>
+<div class="header-actions">
+<button aria-label="Buscar" class="icon-btn mobile-search-trigger" data-mobile-search=""><svg class="icon" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg></button>
+<a aria-label="Buscar productos" class="icon-btn" href="productos.html"><svg class="icon" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg></a>
+<a aria-label="Mi cuenta" class="icon-btn" href="#" onclick="event.preventDefault();Kekos.toast('Área de cliente disponible en la versión de producción.')"><svg class="icon" viewbox="0 0 24 24"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 20c.8-3.6 3.2-5.4 7-5.4s6.2 1.8 7 5.4"></path></svg></a>
+<button aria-label="Abrir carrito" class="icon-btn" data-open-cart=""><svg class="icon" viewbox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg><span class="badge" data-cart-count="">0</span></button>
+<button aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú de navegación" class="icon-btn mobile-menu-btn" data-mobile-menu="" type="button"><svg class="icon" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="page-intro"><div class="container"><div class="breadcrumbs"><a href="index.html">Inicio</a> · Contacto</div><div class="eyebrow">Estamos aquí</div><h1>Hablemos.</h1><p>Estamos en Av. das Camelias, 141. Puedes llamarnos, escribirnos por WhatsApp o acercarte a la tienda para que te ayudemos personalmente.</p></div></section>
+<section class="contact-grid container">
+<div class="contact-card"><div class="eyebrow">Kekos Vigo</div><h2>Ven a vernos.</h2><p>Kekos está en Av. das Camelias, 141, en Freijeiro. Somos una tienda de proximidad especializada en medias, calcetines, leggings, lencería y complementos.</p><div class="footer-contact"><a href="tel:986205329"><strong>Teléfono</strong><br>986 20 53 29</a><span><strong>Dirección</strong><br>Av. das Camelias, 141, Freijeiro, 36211 Vigo, Pontevedra</span><span><strong>Horario publicado</strong><br>Lunes a sábado: 10:00–14:00 y 17:00–20:30<br>Domingo: cerrado</span></div><div class="store-rating" style="margin-top:18px" aria-label="Valoración publicada de 4,8 sobre 5 con más de 20 reseñas"><span class="stars" aria-hidden="true">★★★★★</span><span>4,8/5</span><small>+20 reseñas publicadas</small></div><div class="location-actions" style="margin-top:18px"><a class="btn btn-primary" href="tel:986205329">Llamar</a><a class="btn btn-ghost" href="https://wa.me/34986205329" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Av.+das+Camelias%2C+141%2C+Freijeiro%2C+36211+Vigo%2C+Pontevedra" target="_blank" rel="noopener">Google Maps</a></div><div class="footer-socials" style="margin-top:18px"><a class="social-link" href="https://www.instagram.com/kekosvigo/" target="_blank" rel="noopener">Instagram @kekosvigo</a></div></div><form class="filters" data-contact-form=""><div class="form-grid">
+<div><label class="form-label" for="nombre">Nombre</label><input class="field" id="nombre" required=""/></div>
+<div><label class="form-label" for="email">Email</label><input class="field" id="email" required="" type="email"/></div>
+<div><label class="form-label" for="mensaje">Mensaje</label><textarea class="field" id="mensaje" required=""></textarea></div>
+<button class="btn btn-primary" type="submit">Enviar mensaje</button>
+</div></form>
+</section>
+
+<section class="section" id="envios" style="padding-top:0"><div class="container"><div class="section-head"><div><div class="eyebrow">Información útil</div><h2>Compra y atención</h2></div></div><div class="benefits"><article class="benefit"><h3>Envíos</h3><p>Consulta condiciones, plazos y disponibilidad al realizar tu pedido o directamente con la tienda.</p></article><article class="benefit" id="devoluciones"><h3>Cambios y devoluciones</h3><p>Para conocer las condiciones aplicables a tu compra, ponte en contacto con Kekos antes de realizar la gestión.</p></article><article class="benefit" id="cuenta"><h3>Atención al cliente</h3><p>Te atendemos por teléfono, en tienda y por WhatsApp.</p></article><article class="benefit" id="privacidad"><h3>Privacidad</h3><p>La información personal del formulario se utilizará únicamente para responder a tu consulta.</p></article></div></div></section>
+<section class="section" style="padding-top:0"><div class="container"><div class="section-head"><div><div class="eyebrow">Dónde estamos</div><h2>Encuentra Kekos en Vigo</h2></div><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Av.+das+Camelias%2C+141%2C+Freijeiro%2C+36211+Vigo%2C+Pontevedra" target="_blank" rel="noopener">Abrir Google Maps</a></div><div class="map-wrap"><iframe src="https://www.google.com/maps?q=Av.+das+Camelias%2C+141%2C+Freijeiro%2C+36211+Vigo%2C+Pontevedra&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Kekos en Av. das Camelias, 141, Vigo"></iframe></div></div></section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand"><img alt="Kekos - Página de inicio" src="images/logo/kekos-logo.jpg"/><p style="margin-top:14px">Kekos es una tienda de proximidad en Vigo especializada en medias, calcetines, leggings, lencería y complementos.</p></div>
+<div><h3 class="footer-title">Comprar</h3><div class="footer-links"><a href="productos.html">Colección</a><a href="productos.html?categoria=Bailarinas">Bailarinas</a><a href="productos.html?categoria=Leggings">Leggings</a><a href="productos.html?categoria=Medias%20y%20lencería">Medias y lencería</a></div></div>
+<div><h3 class="footer-title">Ayuda</h3><div class="footer-links"><a href="contacto.html">Contacto</a><a href="contacto.html#envios">Envíos</a><a href="contacto.html#devoluciones">Cambios y devoluciones</a><a href="contacto.html#privacidad">Política de privacidad</a></div></div>
+<div><h3 class="footer-title" id="newsletter-title">Novedades</h3><p>Recibe novedades, lanzamientos y promociones.</p><form aria-labelledby="newsletter-title" class="newsletter" data-newsletter="" role="form"><input aria-label="Tu email" class="field" placeholder="Tu email" required="" type="email"/><button aria-label="Suscribirse al newsletter" class="btn btn-primary" type="submit">Unirme</button></form><div class="footer-socials"><a class="social-link" href="https://www.instagram.com/kekosvigo/" target="_blank" rel="noopener">Instagram @kekosvigo</a><a class="social-link whatsapp-link" href="https://wa.me/34986205329" target="_blank" rel="noopener">WhatsApp</a></div></div>
+</div>
+<div class="footer-bottom">© 2026 Kekos · Av. das Camelias, 141, Freijeiro, 36211 Vigo, Pontevedra · <a href="https://www.instagram.com/kekosvigo/" target="_blank" rel="noopener">Instagram</a></div>
+</div>
+</footer>
+<nav aria-label="Navegación móvil" class="mobile-bottom-nav">
+<a class="active" href="index.html"><svg class="icon" viewbox="0 0 24 24"><path d="m3 10 9-7 9 7"></path><path d="M5 9v11h14V9M9 20v-6h6v6"></path></svg><span>Inicio</span></a>
+<button data-mobile-cats="" type="button"><svg class="icon" viewbox="0 0 24 24"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v4H4zM14 15h6v4h-6z"></path></svg><span>Categorías</span></button>
+<button data-mobile-search="" type="button"><svg class="icon" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><span>Buscar</span></button>
+<button onclick="Kekos.toast('Favoritos guardados en esta demo desde cada producto.')" type="button"><svg class="icon" viewbox="0 0 24 24"><path d="M20.8 8.7c0 5.5-8.8 10.4-8.8 10.4S3.2 14.2 3.2 8.7A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.5Z"></path></svg><span>Favoritos</span></button>
+<button data-open-cart="" type="button"><svg class="icon" viewbox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg><span>Carrito</span><span class="badge" data-cart-count="">0</span></button>
+</nav>
+<div aria-label="Categorías móviles" class="category-popover"></div>
+<div aria-label="Buscar productos" aria-modal="true" class="mobile-search-overlay" role="dialog">
+<button aria-label="Cerrar búsqueda" class="icon-btn" data-close-search="">×</button>
+<div class="eyebrow" style="margin-top:20px">Kekos</div><h2>¿Qué estás buscando?</h2>
+<form class="mobile-search-box" data-mobile-search-form=""><input autofocus="" class="field" name="q" placeholder="Buscar productos..."/><button class="btn btn-primary" type="submit">Buscar</button></form>
+</div>
+<div class="drawer-backdrop" data-close-cart=""></div>
+<aside aria-label="Carrito de compra" class="cart-drawer">
+<div class="drawer-head"><h3>Tu carrito</h3><button aria-label="Cerrar carrito" class="icon-btn" data-close-cart="">×</button></div>
+<div class="cart-items" data-cart-items=""></div>
+<div class="drawer-foot">
+<div class="total-row"><span>Total</span><span data-cart-total="">0,00 €</span></div>
+<button class="btn btn-primary" data-checkout="" style="width:100%">Finalizar compra</button>
+<p style="font-size:.72rem;margin:9px 0 0;text-align:center">Checkout simulado para la demo.</p>
+</div>
+</aside>
+<script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script>
+<a class="whatsapp-float" href="https://wa.me/34986205329" target="_blank" rel="noopener" aria-label="Escribir a Kekos por WhatsApp"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/></svg></a>
+</body></html>
